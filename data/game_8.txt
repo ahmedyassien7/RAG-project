@@ -1,0 +1,19 @@
+Game Name: Sonic Mania
+
+Game Type: Platformer
+
+Genre: Action, Platform, Side-Scrolling, Single Player
+
+Description:
+Sonic Mania is a fast-paced side-scrolling platformer that celebrates the classic Sonic the Hedgehog series. Players control Sonic, Tails, or Knuckles as they navigate vibrant levels filled with loops, springs, enemies, and hidden secrets. The game features retro-inspired visuals and music while introducing new zones and mechanics.
+
+Gameplay:
+2D platforming gameplay emphasizing speed, precise jumping, and collecting rings. Players can use character-specific abilities, defeat enemies, and find secret paths. The game includes both single-player and local co-op modes.
+
+Platforms:
+PC, Nintendo Switch, PlayStation 4, Xbox One
+
+How Long To Beat:
+Main Story: 6 hours
+Main + Extras: 10 hours
+Completionist: 12 hours

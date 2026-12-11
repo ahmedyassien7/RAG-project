@@ -1,0 +1,19 @@
+Game Name: Minecraft
+
+Game Type: Sandbox
+
+Genre: Sandbox, Survival, Adventure, Exploration, Single Player, Multiplayer
+
+Description:
+Minecraft is a sandbox game that allows players to explore, build, and survive in a block-based, procedurally generated world. Players gather resources, craft tools, construct buildings, and face creatures such as zombies and skeletons. The game encourages creativity, exploration, and problem-solving in both survival and creative modes.
+
+Gameplay:
+Players can play in survival mode, managing health and hunger while facing hostile mobs, or in creative mode with unlimited resources to build freely. Multiplayer allows collaboration or competition with others. The game includes crafting, exploration, combat, and mini-games created by the community.
+
+Platforms:
+PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Mobile
+
+How Long To Beat:
+Main Story: Not Applicable (Sandbox Game)
+Main + Extras: Not Applicable
+Completionist: Not Applicable

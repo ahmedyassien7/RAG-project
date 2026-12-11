@@ -1,0 +1,19 @@
+Game Name: Counter-Strike
+
+Game Type: First-Person Shooter
+
+Genre: Shooter, Action, Multiplayer, Competitive, Team-Based
+
+Description:
+Counter-Strike is a competitive first-person shooter where two teams, Terrorists and Counter-Terrorists, face off to complete objectives such as bomb planting/defusal or hostage rescue. The game emphasizes strategy, teamwork, and precise aiming, with a variety of maps and game modes that challenge players’ coordination and reflexes.
+
+Gameplay:
+First-person shooter gameplay with tactical, team-based objectives. Players choose weapons, plan strategies, and coordinate with teammates to win rounds. The game includes multiple modes such as classic bomb defusal, hostage rescue, and deathmatch, as well as online competitive matches.
+
+Platforms:
+PC, macOS, Linux
+
+How Long To Beat:
+Main Story: Not Applicable (Multiplayer Game)
+Main + Extras: Not Applicable
+Completionist: Not Applicable

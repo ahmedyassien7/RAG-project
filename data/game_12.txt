@@ -1,0 +1,19 @@
+Game Name: League of Legends
+
+Game Type: MOBA
+
+Genre: Multiplayer Online Battle Arena, Action, Strategy, Competitive, Online
+
+Description:
+League of Legends is a competitive multiplayer online battle arena (MOBA) game where two teams of five players each control unique champions with distinct abilities. Players aim to destroy the opposing team's Nexus while defending their own, strategizing through teamwork, map control, and champion selection. The game has a rich lore with a large roster of characters.
+
+Gameplay:
+Top-down, real-time strategy and action gameplay. Players select champions, level up, acquire items, and work with teammates to defeat enemy players and minions. Matches take place on the Summoner’s Rift map, and success requires coordination, timing, and tactical decisions.
+
+Platforms:
+PC, macOS
+
+How Long To Beat:
+Main Story: Not Applicable (Online Game)
+Main + Extras: Not Applicable
+Completionist: Not Applicable

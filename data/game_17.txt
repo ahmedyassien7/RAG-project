@@ -1,0 +1,19 @@
+Game Name: The Legend of Zelda: Breath of the Wild
+
+Game Type: Action-Adventure
+
+Genre: Action, Adventure, Open-World, Exploration, Single Player
+
+Description:
+Set in the vast kingdom of Hyrule, players control Link, who awakens from a long slumber to defeat Calamity Ganon and save Princess Zelda. The game emphasizes open-world exploration, survival, and puzzle-solving, allowing players to tackle challenges in multiple ways and uncover hidden secrets throughout the kingdom.
+
+Gameplay:
+Third-person exploration with action-adventure mechanics. Players can climb, glide, cook, fight enemies, and solve environmental puzzles. The game features physics-based interactions, dynamic weather, and a non-linear story progression, encouraging creative problem-solving and exploration.
+
+Platforms:
+Nintendo Switch, Wii U
+
+How Long To Beat:
+Main Story: 50 hours
+Main + Extras: 100 hours
+Completionist: 200 hours

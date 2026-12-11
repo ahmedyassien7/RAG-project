@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Gradio's local cache and temp files
+.gradio/
+
+# Secrets: never commit the key
+.env
+.env.*
+!.env.example
+
+# The debug script that prints the Cohere key (delete it, or add its exact name)
+debug*.py
+*_debug.py
+cohere_key*
+*_key.txt

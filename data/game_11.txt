@@ -1,0 +1,19 @@
+Game Name: Hollow Knight
+
+Game Type: Action-Adventure
+
+Genre: Action, Metroidvania, Platform, Exploration, Single Player
+
+Description:
+Hollow Knight is a challenging action-adventure game set in the ruined, insect-populated kingdom of Hallownest. Players control the silent protagonist known as the Knight as they explore interconnected areas, uncover secrets, and face formidable enemies. The story is subtle, revealed through environmental storytelling, NPC interactions, and hidden lore.
+
+Gameplay:
+2D side-scrolling action with Metroidvania-style exploration. Players engage in precise combat with a variety of enemies, learn new abilities, and traverse challenging platforming sequences. Exploration and discovery are key, with upgrades, hidden areas, and optional bosses enriching the experience.
+
+Platforms:
+PC, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One
+
+How Long To Beat:
+Main Story: 30 hours
+Main + Extras: 45 hours
+Completionist: 60 hours

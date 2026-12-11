@@ -1,0 +1,19 @@
+question,expected_file
+What genre is the game about space exploration?,YOUR_FILE_1.txt
+Which games are open world?,YOUR_FILE_2.txt
+What is the story of the game set in a post-apocalyptic world?,YOUR_FILE_3.txt
+Which game has zombies?,YOUR_FILE_4.txt
+Who developed the racing game?,YOUR_FILE_5.txt
+What year was the game about pirates released?,YOUR_FILE_6.txt
+Which platforms can the game about knights be played on?,YOUR_FILE_7.txt
+Does the game about dragons support multiplayer?,YOUR_FILE_8.txt
+What are the top 3 games and their genre and story?,YOUR_FILE_9.txt
+Which game has the longest story mode?,YOUR_FILE_10.txt
+What DLC exists for the game about samurai?,YOUR_FILE_11.txt
+Is there a co-op mode in the survival game?,YOUR_FILE_12.txt
+How does the combat system work in the game about wizards?,YOUR_FILE_13.txt
+Which games have a female protagonist?,YOUR_FILE_14.txt
+What engine was used to build the city builder game?,YOUR_FILE_15.txt
+How long is the main story of the detective game?,YOUR_FILE_16.txt
+Which game is set in ancient Egypt?,YOUR_FILE_17.txt
+What are the system requirements for the game about mechs?,YOUR_FILE_18.txt
